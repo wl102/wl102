@@ -1,34 +1,323 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 158" width="880" height="158" role="img" aria-label="Core Focus Areas: AI Security Agents, Distributed Storage, Backend Engineering">
-  <!-- Card 1 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 164" width="880" height="164" role="img" aria-label="8-bit RPG Skill Cards: AI Security Agents, Distributed Storage, Backend Systems">
+
   <g transform="translate(0, 0)">
-    <rect x="1" y="1" width="280" height="155" rx="12" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
-    <text x="22" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.08em" fill="#38BDF8">01 // AI AGENTS</text>
-    <text x="22" y="58" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" letter-spacing="-0.01em" fill="#FAFAFA">Autonomous Security</text>
-    <text x="22" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A1A1AA">Attack DAG modeling, sub-agent</text>
-    <text x="22" y="103" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A1A1AA">orchestration &amp; progressive skills.</text>
-    <line x1="22" y1="122" x2="259" y2="122" stroke="#1F242D" stroke-width="1"/>
-    <text x="22" y="140" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#71717A">Python · LLM · Pentest</text>
+    <g shape-rendering="crispEdges">
+      <rect x="6" y="6" width="276" height="156" fill="#020617"/>
+      <rect x="0" y="0" width="276" height="156" fill="#0F172A"/>
+      <rect x="0" y="0" width="276" height="3" fill="#334155"/>
+      <rect x="0" y="153" width="276" height="3" fill="#334155"/>
+      <rect x="0" y="0" width="3" height="156" fill="#334155"/>
+      <rect x="273" y="0" width="3" height="156" fill="#334155"/>
+      <rect x="0" y="0" width="276" height="3" fill="#38BDF8"/>
+      <rect x="234" y="18" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="18" width="3" height="3" fill="#38BDF8"/>
+      <rect x="240" y="18" width="3" height="3" fill="#38BDF8"/>
+      <rect x="228" y="21" width="3" height="3" fill="#38BDF8"/>
+      <rect x="231" y="21" width="3" height="3" fill="#38BDF8"/>
+      <rect x="234" y="21" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="21" width="3" height="3" fill="#38BDF8"/>
+      <rect x="240" y="21" width="3" height="3" fill="#38BDF8"/>
+      <rect x="243" y="21" width="3" height="3" fill="#38BDF8"/>
+      <rect x="246" y="21" width="3" height="3" fill="#38BDF8"/>
+      <rect x="225" y="24" width="3" height="3" fill="#38BDF8"/>
+      <rect x="228" y="24" width="3" height="3" fill="#38BDF8"/>
+      <rect x="231" y="24" width="3" height="3" fill="#0284C7"/>
+      <rect x="234" y="24" width="3" height="3" fill="#0284C7"/>
+      <rect x="237" y="24" width="3" height="3" fill="#0284C7"/>
+      <rect x="240" y="24" width="3" height="3" fill="#0284C7"/>
+      <rect x="243" y="24" width="3" height="3" fill="#0284C7"/>
+      <rect x="246" y="24" width="3" height="3" fill="#38BDF8"/>
+      <rect x="249" y="24" width="3" height="3" fill="#38BDF8"/>
+      <rect x="225" y="27" width="3" height="3" fill="#38BDF8"/>
+      <rect x="228" y="27" width="3" height="3" fill="#38BDF8"/>
+      <rect x="231" y="27" width="3" height="3" fill="#FEF08A"/>
+      <rect x="234" y="27" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="27" width="3" height="3" fill="#38BDF8"/>
+      <rect x="240" y="27" width="3" height="3" fill="#38BDF8"/>
+      <rect x="243" y="27" width="3" height="3" fill="#FEF08A"/>
+      <rect x="246" y="27" width="3" height="3" fill="#38BDF8"/>
+      <rect x="249" y="27" width="3" height="3" fill="#38BDF8"/>
+      <rect x="225" y="30" width="3" height="3" fill="#38BDF8"/>
+      <rect x="228" y="30" width="3" height="3" fill="#38BDF8"/>
+      <rect x="231" y="30" width="3" height="3" fill="#0284C7"/>
+      <rect x="234" y="30" width="3" height="3" fill="#0284C7"/>
+      <rect x="237" y="30" width="3" height="3" fill="#0284C7"/>
+      <rect x="240" y="30" width="3" height="3" fill="#0284C7"/>
+      <rect x="243" y="30" width="3" height="3" fill="#0284C7"/>
+      <rect x="246" y="30" width="3" height="3" fill="#38BDF8"/>
+      <rect x="249" y="30" width="3" height="3" fill="#38BDF8"/>
+      <rect x="228" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="231" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="234" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="240" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="243" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="246" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="36" width="3" height="3" fill="#38BDF8"/>
+      <rect x="228" y="39" width="3" height="3" fill="#38BDF8"/>
+      <rect x="231" y="39" width="3" height="3" fill="#38BDF8"/>
+      <rect x="234" y="39" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="39" width="3" height="3" fill="#38BDF8"/>
+      <rect x="240" y="39" width="3" height="3" fill="#38BDF8"/>
+      <rect x="243" y="39" width="3" height="3" fill="#38BDF8"/>
+      <rect x="246" y="39" width="3" height="3" fill="#38BDF8"/>
+      <rect x="228" y="42" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="42" width="3" height="3" fill="#38BDF8"/>
+      <rect x="246" y="42" width="3" height="3" fill="#38BDF8"/>
+      <rect x="225" y="45" width="3" height="3" fill="#38BDF8"/>
+      <rect x="228" y="45" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="45" width="3" height="3" fill="#38BDF8"/>
+      <rect x="246" y="45" width="3" height="3" fill="#38BDF8"/>
+      <rect x="249" y="45" width="3" height="3" fill="#38BDF8"/>
+      <rect x="225" y="48" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="48" width="3" height="3" fill="#38BDF8"/>
+      <rect x="249" y="48" width="3" height="3" fill="#38BDF8"/>
+      <!-- Pixel EXP Bar -->
+      <rect x="20" y="114" width="236" height="8" fill="#1E293B"/>
+      <rect x="20" y="114" width="196" height="8" fill="#38BDF8"/>
+    </g>
+    <text x="20" y="30" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#38BDF8">SKILL 01</text>
+    <text x="20" y="56" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15.5" font-weight="700" fill="#F8FAFC">AI Security Agents</text>
+    <text x="20" y="80" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">Attack DAG &amp; sub-agent loops,</text>
+    <text x="20" y="99" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">progressive skills &amp; pentest.</text>
+    <text x="20" y="140" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Python · LLM · Ion</text>
   </g>
-
-  <!-- Card 2 -->
-  <g transform="translate(299, 0)">
-    <rect x="1" y="1" width="280" height="155" rx="12" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
-    <text x="22" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.08em" fill="#818CF8">02 // STORAGE</text>
-    <text x="22" y="58" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" letter-spacing="-0.01em" fill="#FAFAFA">Distributed KV Engines</text>
-    <text x="22" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A1A1AA">Append-only Bitcask logs, CRC32</text>
-    <text x="22" y="103" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A1A1AA">recovery, Raft &amp; compaction.</text>
-    <line x1="22" y1="122" x2="259" y2="122" stroke="#1F242D" stroke-width="1"/>
-    <text x="22" y="140" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#71717A">Go · Raft · Bitcask</text>
+  <g transform="translate(298, 0)">
+    <g shape-rendering="crispEdges">
+      <rect x="6" y="6" width="276" height="156" fill="#020617"/>
+      <rect x="0" y="0" width="276" height="156" fill="#0F172A"/>
+      <rect x="0" y="0" width="276" height="3" fill="#334155"/>
+      <rect x="0" y="153" width="276" height="3" fill="#334155"/>
+      <rect x="0" y="0" width="3" height="156" fill="#334155"/>
+      <rect x="273" y="0" width="3" height="156" fill="#334155"/>
+      <rect x="0" y="0" width="276" height="3" fill="#818CF8"/>
+      <rect x="225" y="18" width="3" height="3" fill="#818CF8"/>
+      <rect x="228" y="18" width="3" height="3" fill="#818CF8"/>
+      <rect x="231" y="18" width="3" height="3" fill="#818CF8"/>
+      <rect x="234" y="18" width="3" height="3" fill="#818CF8"/>
+      <rect x="237" y="18" width="3" height="3" fill="#818CF8"/>
+      <rect x="240" y="18" width="3" height="3" fill="#818CF8"/>
+      <rect x="243" y="18" width="3" height="3" fill="#818CF8"/>
+      <rect x="246" y="18" width="3" height="3" fill="#818CF8"/>
+      <rect x="249" y="18" width="3" height="3" fill="#818CF8"/>
+      <rect x="222" y="21" width="3" height="3" fill="#818CF8"/>
+      <rect x="225" y="21" width="3" height="3" fill="#312E81"/>
+      <rect x="228" y="21" width="3" height="3" fill="#312E81"/>
+      <rect x="231" y="21" width="3" height="3" fill="#312E81"/>
+      <rect x="234" y="21" width="3" height="3" fill="#312E81"/>
+      <rect x="237" y="21" width="3" height="3" fill="#312E81"/>
+      <rect x="240" y="21" width="3" height="3" fill="#312E81"/>
+      <rect x="243" y="21" width="3" height="3" fill="#312E81"/>
+      <rect x="246" y="21" width="3" height="3" fill="#312E81"/>
+      <rect x="249" y="21" width="3" height="3" fill="#312E81"/>
+      <rect x="252" y="21" width="3" height="3" fill="#818CF8"/>
+      <rect x="222" y="24" width="3" height="3" fill="#818CF8"/>
+      <rect x="225" y="24" width="3" height="3" fill="#312E81"/>
+      <rect x="228" y="24" width="3" height="3" fill="#312E81"/>
+      <rect x="231" y="24" width="3" height="3" fill="#38BDF8"/>
+      <rect x="234" y="24" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="24" width="3" height="3" fill="#38BDF8"/>
+      <rect x="240" y="24" width="3" height="3" fill="#38BDF8"/>
+      <rect x="243" y="24" width="3" height="3" fill="#312E81"/>
+      <rect x="246" y="24" width="3" height="3" fill="#312E81"/>
+      <rect x="249" y="24" width="3" height="3" fill="#312E81"/>
+      <rect x="252" y="24" width="3" height="3" fill="#818CF8"/>
+      <rect x="225" y="27" width="3" height="3" fill="#818CF8"/>
+      <rect x="228" y="27" width="3" height="3" fill="#818CF8"/>
+      <rect x="231" y="27" width="3" height="3" fill="#818CF8"/>
+      <rect x="234" y="27" width="3" height="3" fill="#818CF8"/>
+      <rect x="237" y="27" width="3" height="3" fill="#818CF8"/>
+      <rect x="240" y="27" width="3" height="3" fill="#818CF8"/>
+      <rect x="243" y="27" width="3" height="3" fill="#818CF8"/>
+      <rect x="246" y="27" width="3" height="3" fill="#818CF8"/>
+      <rect x="249" y="27" width="3" height="3" fill="#818CF8"/>
+      <rect x="222" y="30" width="3" height="3" fill="#818CF8"/>
+      <rect x="225" y="30" width="3" height="3" fill="#312E81"/>
+      <rect x="228" y="30" width="3" height="3" fill="#312E81"/>
+      <rect x="231" y="30" width="3" height="3" fill="#312E81"/>
+      <rect x="234" y="30" width="3" height="3" fill="#312E81"/>
+      <rect x="237" y="30" width="3" height="3" fill="#312E81"/>
+      <rect x="240" y="30" width="3" height="3" fill="#312E81"/>
+      <rect x="243" y="30" width="3" height="3" fill="#312E81"/>
+      <rect x="246" y="30" width="3" height="3" fill="#312E81"/>
+      <rect x="249" y="30" width="3" height="3" fill="#312E81"/>
+      <rect x="252" y="30" width="3" height="3" fill="#818CF8"/>
+      <rect x="222" y="33" width="3" height="3" fill="#818CF8"/>
+      <rect x="225" y="33" width="3" height="3" fill="#312E81"/>
+      <rect x="228" y="33" width="3" height="3" fill="#312E81"/>
+      <rect x="231" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="234" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="240" y="33" width="3" height="3" fill="#38BDF8"/>
+      <rect x="243" y="33" width="3" height="3" fill="#312E81"/>
+      <rect x="246" y="33" width="3" height="3" fill="#312E81"/>
+      <rect x="249" y="33" width="3" height="3" fill="#312E81"/>
+      <rect x="252" y="33" width="3" height="3" fill="#818CF8"/>
+      <rect x="225" y="36" width="3" height="3" fill="#818CF8"/>
+      <rect x="228" y="36" width="3" height="3" fill="#818CF8"/>
+      <rect x="231" y="36" width="3" height="3" fill="#818CF8"/>
+      <rect x="234" y="36" width="3" height="3" fill="#818CF8"/>
+      <rect x="237" y="36" width="3" height="3" fill="#818CF8"/>
+      <rect x="240" y="36" width="3" height="3" fill="#818CF8"/>
+      <rect x="243" y="36" width="3" height="3" fill="#818CF8"/>
+      <rect x="246" y="36" width="3" height="3" fill="#818CF8"/>
+      <rect x="249" y="36" width="3" height="3" fill="#818CF8"/>
+      <rect x="222" y="39" width="3" height="3" fill="#818CF8"/>
+      <rect x="225" y="39" width="3" height="3" fill="#312E81"/>
+      <rect x="228" y="39" width="3" height="3" fill="#312E81"/>
+      <rect x="231" y="39" width="3" height="3" fill="#312E81"/>
+      <rect x="234" y="39" width="3" height="3" fill="#312E81"/>
+      <rect x="237" y="39" width="3" height="3" fill="#312E81"/>
+      <rect x="240" y="39" width="3" height="3" fill="#312E81"/>
+      <rect x="243" y="39" width="3" height="3" fill="#312E81"/>
+      <rect x="246" y="39" width="3" height="3" fill="#312E81"/>
+      <rect x="249" y="39" width="3" height="3" fill="#312E81"/>
+      <rect x="252" y="39" width="3" height="3" fill="#818CF8"/>
+      <rect x="222" y="42" width="3" height="3" fill="#818CF8"/>
+      <rect x="225" y="42" width="3" height="3" fill="#312E81"/>
+      <rect x="228" y="42" width="3" height="3" fill="#312E81"/>
+      <rect x="231" y="42" width="3" height="3" fill="#38BDF8"/>
+      <rect x="234" y="42" width="3" height="3" fill="#38BDF8"/>
+      <rect x="237" y="42" width="3" height="3" fill="#38BDF8"/>
+      <rect x="240" y="42" width="3" height="3" fill="#38BDF8"/>
+      <rect x="243" y="42" width="3" height="3" fill="#312E81"/>
+      <rect x="246" y="42" width="3" height="3" fill="#312E81"/>
+      <rect x="249" y="42" width="3" height="3" fill="#312E81"/>
+      <rect x="252" y="42" width="3" height="3" fill="#818CF8"/>
+      <rect x="225" y="45" width="3" height="3" fill="#818CF8"/>
+      <rect x="228" y="45" width="3" height="3" fill="#818CF8"/>
+      <rect x="231" y="45" width="3" height="3" fill="#818CF8"/>
+      <rect x="234" y="45" width="3" height="3" fill="#818CF8"/>
+      <rect x="237" y="45" width="3" height="3" fill="#818CF8"/>
+      <rect x="240" y="45" width="3" height="3" fill="#818CF8"/>
+      <rect x="243" y="45" width="3" height="3" fill="#818CF8"/>
+      <rect x="246" y="45" width="3" height="3" fill="#818CF8"/>
+      <rect x="249" y="45" width="3" height="3" fill="#818CF8"/>
+      <!-- Pixel EXP Bar -->
+      <rect x="20" y="114" width="236" height="8" fill="#1E293B"/>
+      <rect x="20" y="114" width="188" height="8" fill="#818CF8"/>
+    </g>
+    <text x="20" y="30" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#818CF8">SKILL 02</text>
+    <text x="20" y="56" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15.5" font-weight="700" fill="#F8FAFC">Distributed Storage</text>
+    <text x="20" y="80" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">Bitcask append-only logs, CRC32</text>
+    <text x="20" y="99" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">recovery, Raft &amp; compaction.</text>
+    <text x="20" y="140" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Go · Raft · Bitcask</text>
   </g>
-
-  <!-- Card 3 -->
-  <g transform="translate(598, 0)">
-    <rect x="1" y="1" width="280" height="155" rx="12" fill="#0D1117" stroke="#27272A" stroke-width="1"/>
-    <text x="22" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.08em" fill="#34D399">03 // SYSTEMS</text>
-    <text x="22" y="58" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" letter-spacing="-0.01em" fill="#FAFAFA">Backend Craft</text>
-    <text x="22" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A1A1AA">High-throughput services, profiling,</text>
-    <text x="22" y="103" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A1A1AA">Linux internals &amp; clean systems.</text>
-    <line x1="22" y1="122" x2="259" y2="122" stroke="#1F242D" stroke-width="1"/>
-    <text x="22" y="140" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#71717A">Go · Linux · Concurrency</text>
+  <g transform="translate(596, 0)">
+    <g shape-rendering="crispEdges">
+      <rect x="6" y="6" width="276" height="156" fill="#020617"/>
+      <rect x="0" y="0" width="276" height="156" fill="#0F172A"/>
+      <rect x="0" y="0" width="276" height="3" fill="#334155"/>
+      <rect x="0" y="153" width="276" height="3" fill="#334155"/>
+      <rect x="0" y="0" width="3" height="156" fill="#334155"/>
+      <rect x="273" y="0" width="3" height="156" fill="#334155"/>
+      <rect x="0" y="0" width="276" height="3" fill="#34D399"/>
+      <rect x="222" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="225" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="228" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="231" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="234" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="237" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="240" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="243" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="246" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="249" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="252" y="18" width="3" height="3" fill="#34D399"/>
+      <rect x="222" y="21" width="3" height="3" fill="#34D399"/>
+      <rect x="225" y="21" width="3" height="3" fill="#064E3B"/>
+      <rect x="228" y="21" width="3" height="3" fill="#064E3B"/>
+      <rect x="231" y="21" width="3" height="3" fill="#064E3B"/>
+      <rect x="234" y="21" width="3" height="3" fill="#064E3B"/>
+      <rect x="237" y="21" width="3" height="3" fill="#064E3B"/>
+      <rect x="240" y="21" width="3" height="3" fill="#064E3B"/>
+      <rect x="243" y="21" width="3" height="3" fill="#064E3B"/>
+      <rect x="246" y="21" width="3" height="3" fill="#064E3B"/>
+      <rect x="249" y="21" width="3" height="3" fill="#064E3B"/>
+      <rect x="252" y="21" width="3" height="3" fill="#34D399"/>
+      <rect x="222" y="24" width="3" height="3" fill="#34D399"/>
+      <rect x="225" y="24" width="3" height="3" fill="#064E3B"/>
+      <rect x="228" y="24" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="231" y="24" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="234" y="24" width="3" height="3" fill="#064E3B"/>
+      <rect x="237" y="24" width="3" height="3" fill="#064E3B"/>
+      <rect x="240" y="24" width="3" height="3" fill="#064E3B"/>
+      <rect x="243" y="24" width="3" height="3" fill="#064E3B"/>
+      <rect x="246" y="24" width="3" height="3" fill="#064E3B"/>
+      <rect x="249" y="24" width="3" height="3" fill="#064E3B"/>
+      <rect x="252" y="24" width="3" height="3" fill="#34D399"/>
+      <rect x="222" y="27" width="3" height="3" fill="#34D399"/>
+      <rect x="225" y="27" width="3" height="3" fill="#064E3B"/>
+      <rect x="228" y="27" width="3" height="3" fill="#064E3B"/>
+      <rect x="231" y="27" width="3" height="3" fill="#064E3B"/>
+      <rect x="234" y="27" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="237" y="27" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="240" y="27" width="3" height="3" fill="#064E3B"/>
+      <rect x="243" y="27" width="3" height="3" fill="#064E3B"/>
+      <rect x="246" y="27" width="3" height="3" fill="#064E3B"/>
+      <rect x="249" y="27" width="3" height="3" fill="#064E3B"/>
+      <rect x="252" y="27" width="3" height="3" fill="#34D399"/>
+      <rect x="222" y="30" width="3" height="3" fill="#34D399"/>
+      <rect x="225" y="30" width="3" height="3" fill="#064E3B"/>
+      <rect x="228" y="30" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="231" y="30" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="234" y="30" width="3" height="3" fill="#064E3B"/>
+      <rect x="237" y="30" width="3" height="3" fill="#064E3B"/>
+      <rect x="240" y="30" width="3" height="3" fill="#064E3B"/>
+      <rect x="243" y="30" width="3" height="3" fill="#064E3B"/>
+      <rect x="246" y="30" width="3" height="3" fill="#064E3B"/>
+      <rect x="249" y="30" width="3" height="3" fill="#064E3B"/>
+      <rect x="252" y="30" width="3" height="3" fill="#34D399"/>
+      <rect x="222" y="33" width="3" height="3" fill="#34D399"/>
+      <rect x="225" y="33" width="3" height="3" fill="#064E3B"/>
+      <rect x="228" y="33" width="3" height="3" fill="#064E3B"/>
+      <rect x="231" y="33" width="3" height="3" fill="#064E3B"/>
+      <rect x="234" y="33" width="3" height="3" fill="#064E3B"/>
+      <rect x="237" y="33" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="240" y="33" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="243" y="33" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="246" y="33" width="3" height="3" fill="#F8FAFC"/>
+      <rect x="249" y="33" width="3" height="3" fill="#064E3B"/>
+      <rect x="252" y="33" width="3" height="3" fill="#34D399"/>
+      <rect x="222" y="36" width="3" height="3" fill="#34D399"/>
+      <rect x="225" y="36" width="3" height="3" fill="#064E3B"/>
+      <rect x="228" y="36" width="3" height="3" fill="#064E3B"/>
+      <rect x="231" y="36" width="3" height="3" fill="#064E3B"/>
+      <rect x="234" y="36" width="3" height="3" fill="#064E3B"/>
+      <rect x="237" y="36" width="3" height="3" fill="#064E3B"/>
+      <rect x="240" y="36" width="3" height="3" fill="#064E3B"/>
+      <rect x="243" y="36" width="3" height="3" fill="#064E3B"/>
+      <rect x="246" y="36" width="3" height="3" fill="#064E3B"/>
+      <rect x="249" y="36" width="3" height="3" fill="#064E3B"/>
+      <rect x="252" y="36" width="3" height="3" fill="#34D399"/>
+      <rect x="222" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="225" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="228" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="231" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="234" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="237" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="240" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="243" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="246" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="249" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="252" y="39" width="3" height="3" fill="#34D399"/>
+      <rect x="234" y="42" width="3" height="3" fill="#34D399"/>
+      <rect x="237" y="42" width="3" height="3" fill="#34D399"/>
+      <rect x="240" y="42" width="3" height="3" fill="#34D399"/>
+      <rect x="228" y="45" width="3" height="3" fill="#34D399"/>
+      <rect x="231" y="45" width="3" height="3" fill="#34D399"/>
+      <rect x="234" y="45" width="3" height="3" fill="#34D399"/>
+      <rect x="237" y="45" width="3" height="3" fill="#34D399"/>
+      <rect x="240" y="45" width="3" height="3" fill="#34D399"/>
+      <rect x="243" y="45" width="3" height="3" fill="#34D399"/>
+      <rect x="246" y="45" width="3" height="3" fill="#34D399"/>
+      <!-- Pixel EXP Bar -->
+      <rect x="20" y="114" width="236" height="8" fill="#1E293B"/>
+      <rect x="20" y="114" width="192" height="8" fill="#34D399"/>
+    </g>
+    <text x="20" y="30" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#34D399">SKILL 03</text>
+    <text x="20" y="56" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15.5" font-weight="700" fill="#F8FAFC">Backend Systems</text>
+    <text x="20" y="80" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">High-throughput services, Linux</text>
+    <text x="20" y="99" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">internals &amp; concurrency craft.</text>
+    <text x="20" y="140" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Go · Linux · 1BRC</text>
   </g>
 </svg>

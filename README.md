@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://wl102.github.io/" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img src="./assets/hero-light.svg" alt="lian.wang (@wl102) — 8-Bit Pixel Boy & Cat Profile Banner" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-hero-light.svg" />
+      <img src="./assets/pixel-hero-light.svg" alt="lian.wang (@wl102) — 8-Bit Pixel Boy & Cat Profile Banner" width="100%" />
     </picture>
   </a>
 </p>
@@ -21,9 +21,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg" />
-    <img src="./assets/pillars-light.svg" alt="8-Bit Skill Cards: AI Security Agents, Distributed Storage, Backend Systems" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-pillars-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-pillars-light.svg" />
+    <img src="./assets/pixel-pillars-light.svg" alt="8-Bit Skill Cards: AI Security Agents, Distributed Storage, Backend Systems" width="100%" />
   </picture>
 </p>
 

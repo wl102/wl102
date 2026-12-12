@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 158" width="880" height="158" role="img" aria-label="Core Focus Areas: AI Security Agents, Distributed Storage, Backend Engineering">
+  <!-- Card 1 -->
+  <g transform="translate(0, 0)">
+    <rect x="1" y="1" width="280" height="155" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+    <text x="22" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#0284C7">01 // AI AGENTS</text>
+    <text x="22" y="58" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" letter-spacing="-0.01em" fill="#09090B">Autonomous Security</text>
+    <text x="22" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#52525B">Attack DAG modeling, sub-agent</text>
+    <text x="22" y="103" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#52525B">orchestration &amp; progressive skills.</text>
+    <line x1="22" y1="122" x2="259" y2="122" stroke="#F4F4F5" stroke-width="1"/>
+    <text x="22" y="140" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#71717A">Python · LLM · Pentest</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(299, 0)">
+    <rect x="1" y="1" width="280" height="155" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+    <text x="22" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#4F46E5">02 // STORAGE</text>
+    <text x="22" y="58" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" letter-spacing="-0.01em" fill="#09090B">Distributed KV Engines</text>
+    <text x="22" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#52525B">Append-only Bitcask logs, CRC32</text>
+    <text x="22" y="103" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#52525B">recovery, Raft &amp; compaction.</text>
+    <line x1="22" y1="122" x2="259" y2="122" stroke="#F4F4F5" stroke-width="1"/>
+    <text x="22" y="140" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#71717A">Go · Raft · Bitcask</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(598, 0)">
+    <rect x="1" y="1" width="280" height="155" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+    <text x="22" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#059669">03 // SYSTEMS</text>
+    <text x="22" y="58" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" letter-spacing="-0.01em" fill="#09090B">Backend Craft</text>
+    <text x="22" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#52525B">High-throughput services, profiling,</text>
+    <text x="22" y="103" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#52525B">Linux internals &amp; clean systems.</text>
+    <line x1="22" y1="122" x2="259" y2="122" stroke="#F4F4F5" stroke-width="1"/>
+    <text x="22" y="140" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#71717A">Go · Linux · Concurrency</text>
+  </g>
+</svg>
